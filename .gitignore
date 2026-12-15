@@ -1,0 +1,9 @@
+/build/
+/data/*
+!/data/emails_parsed/
+!/data/emails_parser/
+/data/emails_parser/*
+!/data/emails_parser/include_keywords.txt
+/results/
+__pycache__/
+*.pyc
